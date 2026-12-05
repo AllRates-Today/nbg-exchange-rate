@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by National Bank of Georgia — 42 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-05 by National Bank of Georgia — 42 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | GEL | reference | 0.70523 |
-| AMD | GEL | reference | 0.0071927 |
-| AUD | GEL | reference | 1.7179 |
-| AZN | GEL | reference | 1.5233 |
-| BRL | GEL | reference | 0.4634 |
-| BYN | GEL | reference | 0.8563 |
-| CAD | GEL | reference | 1.8153 |
-| CHF | GEL | reference | 3.0506 |
-| CNY | GEL | reference | 0.38907 |
-| CZK | GEL | reference | 0.11527 |
-| DKK | GEL | reference | 0.37541 |
-| EGP | GEL | reference | 0.04792 |
-| EUR | GEL | reference | 2.8056 |
-| GBP | GEL | reference | 3.3614 |
+| AED | GEL | reference | 0.7052 |
+| AMD | GEL | reference | 0.0071924 |
+| AUD | GEL | reference | 1.6989 |
+| AZN | GEL | reference | 1.5225 |
+| BRL | GEL | reference | 0.4569 |
+| BYN | GEL | reference | 0.854 |
+| CAD | GEL | reference | 1.8131 |
+| CHF | GEL | reference | 3.033 |
+| CNY | GEL | reference | 0.38839 |
+| CZK | GEL | reference | 0.11462 |
+| DKK | GEL | reference | 0.37421 |
+| EGP | GEL | reference | 0.04804 |
+| EUR | GEL | reference | 2.7966 |
+| GBP | GEL | reference | 3.3489 |
 | HKD | GEL | reference | 0.33067 |
-| HUF | GEL | reference | 0.007604 |
-| ILS | GEL | reference | 0.79807 |
-| INR | GEL | reference | 0.027862 |
+| HUF | GEL | reference | 0.007556 |
+| ILS | GEL | reference | 0.7883 |
+| INR | GEL | reference | 0.027857 |
 | IRR | GEL | reference | 0.00000131 |
-| ISK | GEL | reference | 0.020478 |
-| JPY | GEL | reference | 0.016138 |
-| KGS | GEL | reference | 0.029617 |
-| KRW | GEL | reference | 0.001961 |
-| KWD | GEL | reference | 8.2284 |
-| KZT | GEL | reference | 0.005669 |
-| MDL | GEL | reference | 0.13968 |
-| NOK | GEL | reference | 0.26308 |
-| NZD | GEL | reference | 1.4003 |
-| PLN | GEL | reference | 0.63229 |
-| QAR | GEL | reference | 0.71057 |
-| RON | GEL | reference | 0.52516 |
-| RSD | GEL | reference | 0.023848 |
-| RUB | GEL | reference | 0.031265 |
-| SEK | GEL | reference | 0.24991 |
-| SGD | GEL | reference | 2.0021 |
-| TJS | GEL | reference | 0.27787 |
-| TMT | GEL | reference | 0.74009 |
-| TRY | GEL | reference | 0.0509 |
-| UAH | GEL | reference | 0.05716 |
-| USD | GEL | reference | 2.5903 |
-| UZS | GEL | reference | 0.0002147 |
-| ZAR | GEL | reference | 0.14979 |
+| ISK | GEL | reference | 0.020411 |
+| JPY | GEL | reference | 0.016081 |
+| KGS | GEL | reference | 0.029616 |
+| KRW | GEL | reference | 0.0019582 |
+| KWD | GEL | reference | 8.215 |
+| KZT | GEL | reference | 0.005648 |
+| MDL | GEL | reference | 0.13932 |
+| NOK | GEL | reference | 0.26044 |
+| NZD | GEL | reference | 1.3902 |
+| PLN | GEL | reference | 0.62831 |
+| QAR | GEL | reference | 0.71056 |
+| RON | GEL | reference | 0.52267 |
+| RSD | GEL | reference | 0.023768 |
+| RUB | GEL | reference | 0.031157 |
+| SEK | GEL | reference | 0.24866 |
+| SGD | GEL | reference | 1.9968 |
+| TJS | GEL | reference | 0.27767 |
+| TMT | GEL | reference | 0.74006 |
+| TRY | GEL | reference | 0.0508 |
+| UAH | GEL | reference | 0.05734 |
+| USD | GEL | reference | 2.5902 |
+| UZS | GEL | reference | 0.0002143 |
+| ZAR | GEL | reference | 0.14801 |
 
 </details>
 
